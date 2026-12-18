@@ -1,0 +1,293 @@
+{
+  "updated_at": "2026-12-19 01:41 KST",
+  "scan_date": "2026-12-18",
+  "scan": {
+    "matched": [
+      {
+        "close_pct": -4.54,
+        "code": "0091L0",
+        "date": "20261218",
+        "high_pct": 7.48,
+        "high_price": 87600,
+        "is_new_high": false,
+        "market": "KOSDAQ",
+        "mcap_eok": 8246,
+        "name": "엔키화이트햇",
+        "near_high_pct": -1.57,
+        "prev_52w_high": 89000,
+        "prev_close": 81500,
+        "price": 77800,
+        "tval_eok": 6622
+      },
+      {
+        "close_pct": 1.26,
+        "code": "053800",
+        "date": "20261218",
+        "high_pct": 5.97,
+        "high_price": 337500,
+        "is_new_high": true,
+        "market": "KOSDAQ",
+        "mcap_eok": 35883,
+        "name": "안랩",
+        "near_high_pct": 5.97,
+        "prev_52w_high": 318500,
+        "prev_close": 318500,
+        "price": 322500,
+        "tval_eok": 3452
+      },
+      {
+        "close_pct": 3.7,
+        "code": "136540",
+        "date": "20261218",
+        "high_pct": 13.37,
+        "high_price": 27550,
+        "is_new_high": true,
+        "leader_label": "주도주 신고가 종목",
+        "market": "KOSDAQ",
+        "mcap_eok": 3094,
+        "name": "윈스테크넷",
+        "near_high_pct": 13.37,
+        "prev_52w_high": 24300,
+        "prev_close": 24300,
+        "price": 25200,
+        "theme_label": "보안·양자보안",
+        "tval_eok": 1445
+      },
+      {
+        "close_pct": -1.94,
+        "code": "437730",
+        "date": "20261218",
+        "high_pct": 7.17,
+        "high_price": 88200,
+        "is_new_high": false,
+        "market": "KOSDAQ",
+        "mcap_eok": 26213,
+        "name": "삼현",
+        "near_high_pct": -3.61,
+        "prev_52w_high": 91500,
+        "prev_close": 82300,
+        "price": 80700,
+        "tval_eok": 1004
+      }
+    ],
+    "ok": true,
+    "recommended": {
+      "close_pct": 3.7,
+      "code": "136540",
+      "date": "20261218",
+      "high_pct": 13.37,
+      "high_price": 27550,
+      "is_new_high": true,
+      "leader_label": "주도주 신고가 종목",
+      "market": "KOSDAQ",
+      "mcap_eok": 3094,
+      "name": "윈스테크넷",
+      "near_high_pct": 13.37,
+      "prev_52w_high": 24300,
+      "prev_close": 24300,
+      "price": 25200,
+      "theme_label": "보안·양자보안",
+      "tval_eok": 1445
+    },
+    "scanned_count": 6,
+    "updated_at": "01:41:23"
+  },
+  "backtest": {
+    "avg_ret": 5.45,
+    "cum_ret": 145.35,
+    "mdd": -8.84,
+    "ok": true,
+    "trade_count": 18,
+    "trades": [
+      {
+        "code": "053800",
+        "date": "20261216",
+        "entry": 245000,
+        "exit": 294500,
+        "high_pct": 8.0,
+        "name": "안랩",
+        "reason": "20선 이탈(12:20)",
+        "ret_pct": 20.0
+      },
+      {
+        "code": "437730",
+        "date": "20261215",
+        "entry": 87000,
+        "exit": 86500,
+        "high_pct": 5.41,
+        "name": "삼현",
+        "reason": "20선 이탈(10:00)",
+        "ret_pct": -0.77
+      },
+      {
+        "code": "263860",
+        "date": "20261214",
+        "entry": 74200,
+        "exit": 71100,
+        "high_pct": 14.1,
+        "name": "지니언스",
+        "reason": "20선 이탈(09:00)",
+        "ret_pct": -4.38
+      },
+      {
+        "code": "053800",
+        "date": "20261211",
+        "entry": 215000,
+        "exit": 261000,
+        "high_pct": 6.56,
+        "name": "안랩",
+        "reason": "20선 이탈(12:20)",
+        "ret_pct": 21.2
+      },
+      {
+        "code": "263860",
+        "date": "20261209",
+        "entry": 66000,
+        "exit": 64800,
+        "high_pct": 6.52,
+        "name": "지니언스",
+        "reason": "20선 이탈(09:00)",
+        "ret_pct": -2.02
+      },
+      {
+        "code": "356680",
+        "date": "20261207",
+        "entry": 34000,
+        "exit": 31700,
+        "high_pct": 12.32,
+        "name": "엑스게이트",
+        "reason": "20선 이탈(09:00)",
+        "ret_pct": -6.96
+      },
+      {
+        "code": "263860",
+        "date": "20261203",
+        "entry": 51900,
+        "exit": 57090,
+        "high_pct": 14.13,
+        "name": "지니언스",
+        "reason": "+10% 스탑 잠금(09:30)",
+        "ret_pct": 9.8
+      },
+      {
+        "code": "053800",
+        "date": "20261201",
+        "entry": 184800,
+        "exit": 179600,
+        "high_pct": 11.01,
+        "name": "안랩",
+        "reason": "20선 이탈(09:00)",
+        "ret_pct": -3.01
+      },
+      {
+        "code": "053800",
+        "date": "20261130",
+        "entry": 177100,
+        "exit": 180200,
+        "high_pct": 7.76,
+        "name": "안랩",
+        "reason": "20선 이탈(09:15)",
+        "ret_pct": 1.55
+      },
+      {
+        "code": "263860",
+        "date": "20261127",
+        "entry": 40850,
+        "exit": 48450,
+        "high_pct": 8.73,
+        "name": "지니언스",
+        "reason": "20선 이탈(13:25)",
+        "ret_pct": 18.4
+      },
+      {
+        "code": "053800",
+        "date": "20261126",
+        "entry": 163300,
+        "exit": 179630,
+        "high_pct": 10.77,
+        "name": "안랩",
+        "reason": "+10% 스탑 잠금(09:15)",
+        "ret_pct": 9.8
+      },
+      {
+        "code": "263860",
+        "date": "20261117",
+        "entry": 36600,
+        "exit": 40550,
+        "high_pct": 10.5,
+        "name": "지니언스",
+        "reason": "20선 이탈(10:15)",
+        "ret_pct": 10.59
+      },
+      {
+        "code": "263860",
+        "date": "20261116",
+        "entry": 34750,
+        "exit": 33950,
+        "high_pct": 12.01,
+        "name": "지니언스",
+        "reason": "20선 이탈(09:00)",
+        "ret_pct": -2.5
+      },
+      {
+        "code": "263860",
+        "date": "20261113",
+        "entry": 34150,
+        "exit": 37565,
+        "high_pct": 9.46,
+        "name": "지니언스",
+        "reason": "+10% 스탑 잠금(09:05)",
+        "ret_pct": 9.8
+      },
+      {
+        "code": "042510",
+        "date": "20261012",
+        "entry": 16520,
+        "exit": 18172,
+        "high_pct": 12.19,
+        "name": "라온시큐어",
+        "reason": "+10% 스탑 잠금(09:45)",
+        "ret_pct": 9.8
+      },
+      {
+        "code": "222800",
+        "date": "20261006",
+        "entry": 173900,
+        "exit": 169500,
+        "high_pct": 7.29,
+        "name": "심텍",
+        "reason": "20선 이탈(09:00)",
+        "ret_pct": -2.73
+      },
+      {
+        "code": "222800",
+        "date": "20261002",
+        "entry": 170200,
+        "exit": 179900,
+        "high_pct": 6.88,
+        "name": "심텍",
+        "reason": "20선 이탈(11:30)",
+        "ret_pct": 5.5
+      },
+      {
+        "code": "222800",
+        "date": "20261001",
+        "entry": 160000,
+        "exit": 166700,
+        "high_pct": 6.38,
+        "name": "심텍",
+        "reason": "20선 이탈(11:20)",
+        "ret_pct": 3.99
+      }
+    ],
+    "universe_count": 35,
+    "win_rate": 61.1
+  },
+  "backtest_params": {
+    "mcap_min_eok": 1000,
+    "mcap_max_eok": 50000,
+    "high_filter": "near_high",
+    "exit_mode": "lock10_ma20",
+    "fee_pct": 0.2
+  }
+}
