@@ -1,100 +1,7 @@
 {
-  "updated_at": "2026-12-21 15:59 KST",
-  "scan_date": "2026-12-21",
-  "scan": {
-    "matched": [
-      {
-        "close_pct": -17.7,
-        "code": "0012G0",
-        "date": "20261221",
-        "high_pct": 10.09,
-        "high_price": 31100,
-        "is_new_high": false,
-        "market": "KOSDAQ",
-        "mcap_eok": 1953,
-        "name": "다비오",
-        "near_high_pct": -27.34,
-        "prev_52w_high": 32000,
-        "prev_close": 28250,
-        "price": 23250,
-        "tval_eok": 4432
-      },
-      {
-        "close_pct": 10.94,
-        "code": "356680",
-        "date": "20261221",
-        "high_pct": 13.64,
-        "high_price": 33750,
-        "is_new_high": false,
-        "leader_label": "주도주 신고가 근접 종목",
-        "market": "KOSDAQ",
-        "mcap_eok": 9405,
-        "name": "엑스게이트",
-        "near_high_pct": -7.31,
-        "prev_52w_high": 35550,
-        "prev_close": 29700,
-        "price": 32950,
-        "theme_label": "",
-        "tval_eok": 1435
-      },
-      {
-        "close_pct": -4.62,
-        "code": "263860",
-        "date": "20261221",
-        "high_pct": 10.94,
-        "high_price": 72000,
-        "is_new_high": false,
-        "market": "KOSDAQ",
-        "mcap_eok": 5620,
-        "name": "지니언스",
-        "near_high_pct": -20.33,
-        "prev_52w_high": 77700,
-        "prev_close": 64900,
-        "price": 61900,
-        "tval_eok": 1414
-      },
-      {
-        "close_pct": 9.1,
-        "code": "456010",
-        "date": "20261221",
-        "high_pct": 13.66,
-        "high_price": 41200,
-        "is_new_high": false,
-        "market": "KOSDAQ",
-        "mcap_eok": 5862,
-        "name": "아이씨티케이",
-        "near_high_pct": -11.42,
-        "prev_52w_high": 44650,
-        "prev_close": 36250,
-        "price": 39550,
-        "tval_eok": 1075
-      }
-    ],
-    "ok": true,
-    "recommended": {
-      "close_pct": 10.94,
-      "code": "356680",
-      "date": "20261221",
-      "high_pct": 13.64,
-      "high_price": 33750,
-      "is_new_high": false,
-      "leader_label": "주도주 신고가 근접 종목",
-      "market": "KOSDAQ",
-      "mcap_eok": 9405,
-      "name": "엑스게이트",
-      "near_high_pct": -7.31,
-      "prev_52w_high": 35550,
-      "prev_close": 29700,
-      "price": 32950,
-      "theme_label": "",
-      "tval_eok": 1435
-    },
-    "scanned_count": 13,
-    "updated_at": "15:59:46"
-  },
   "backtest": {
-    "avg_ret": 4.14,
-    "cum_ret": 115.45,
+    "avg_ret": 5.42,
+    "cum_ret": 170.83,
     "mdd": -8.36,
     "ok": true,
     "trade_count": 20,
@@ -110,14 +17,14 @@
         "ret_pct": 9.8
       },
       {
-        "code": "437730",
+        "code": "053800",
         "date": "20261216",
-        "entry": 79700,
-        "exit": 82200,
-        "high_pct": 5.17,
-        "name": "삼현",
-        "reason": "20선 이탈(11:00)",
-        "ret_pct": 2.94
+        "entry": 245000,
+        "exit": 294500,
+        "high_pct": 8.0,
+        "name": "안랩",
+        "reason": "20선 이탈(12:20)",
+        "ret_pct": 20.0
       },
       {
         "code": "437730",
@@ -210,6 +117,16 @@
         "ret_pct": 1.55
       },
       {
+        "code": "263860",
+        "date": "20261127",
+        "entry": 40850,
+        "exit": 48450,
+        "high_pct": 8.73,
+        "name": "지니언스",
+        "reason": "20선 이탈(13:25)",
+        "ret_pct": 18.4
+      },
+      {
         "code": "053800",
         "date": "20261126",
         "entry": 163300,
@@ -247,16 +164,6 @@
         "high_pct": 9.46,
         "name": "지니언스",
         "reason": "+10% 스탑 잠금(09:05)",
-        "ret_pct": 9.8
-      },
-      {
-        "code": "042510",
-        "date": "20261014",
-        "entry": 18110,
-        "exit": 19921,
-        "high_pct": 7.02,
-        "name": "라온시큐어",
-        "reason": "+10% 스탑 잠금(09:30)",
         "ret_pct": 9.8
       },
       {
@@ -309,6 +216,99 @@
     "high_filter": "near_high",
     "mcap_max_eok": 50000,
     "mcap_min_eok": 1000,
-    "near_high_min_pct": -10.0
-  }
+    "near_high_min_pct": -5.0
+  },
+  "scan": {
+    "matched": [
+      {
+        "close_pct": -18.94,
+        "code": "0012G0",
+        "date": "20261221",
+        "high_pct": 10.09,
+        "high_price": 31100,
+        "is_new_high": false,
+        "leader_label": "주도주 신고가 근접 종목",
+        "market": "KOSDAQ",
+        "mcap_eok": 1924,
+        "name": "다비오",
+        "near_high_pct": -2.81,
+        "prev_52w_high": 32000,
+        "prev_close": 28250,
+        "price": 22900,
+        "theme_label": "",
+        "tval_eok": 4454
+      },
+      {
+        "close_pct": 10.94,
+        "code": "356680",
+        "date": "20261221",
+        "high_pct": 13.64,
+        "high_price": 33750,
+        "is_new_high": false,
+        "market": "KOSDAQ",
+        "mcap_eok": 9405,
+        "name": "엑스게이트",
+        "near_high_pct": -5.06,
+        "prev_52w_high": 35550,
+        "prev_close": 29700,
+        "price": 32950,
+        "tval_eok": 1435
+      },
+      {
+        "close_pct": -4.62,
+        "code": "263860",
+        "date": "20261221",
+        "high_pct": 10.94,
+        "high_price": 72000,
+        "is_new_high": false,
+        "market": "KOSDAQ",
+        "mcap_eok": 5620,
+        "name": "지니언스",
+        "near_high_pct": -7.34,
+        "prev_52w_high": 77700,
+        "prev_close": 64900,
+        "price": 61900,
+        "tval_eok": 1414
+      },
+      {
+        "close_pct": 9.1,
+        "code": "456010",
+        "date": "20261221",
+        "high_pct": 13.66,
+        "high_price": 41200,
+        "is_new_high": false,
+        "market": "KOSDAQ",
+        "mcap_eok": 5862,
+        "name": "아이씨티케이",
+        "near_high_pct": -7.73,
+        "prev_52w_high": 44650,
+        "prev_close": 36250,
+        "price": 39550,
+        "tval_eok": 1075
+      }
+    ],
+    "ok": true,
+    "recommended": {
+      "close_pct": -18.94,
+      "code": "0012G0",
+      "date": "20261221",
+      "high_pct": 10.09,
+      "high_price": 31100,
+      "is_new_high": false,
+      "leader_label": "주도주 신고가 근접 종목",
+      "market": "KOSDAQ",
+      "mcap_eok": 1924,
+      "name": "다비오",
+      "near_high_pct": -2.81,
+      "prev_52w_high": 32000,
+      "prev_close": 28250,
+      "price": 22900,
+      "theme_label": "",
+      "tval_eok": 4454
+    },
+    "scanned_count": 13,
+    "updated_at": "16:20:04"
+  },
+  "scan_date": "2026-12-21",
+  "updated_at": "2026-12-21 16:20 KST"
 }
