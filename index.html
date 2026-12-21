@@ -542,7 +542,7 @@
         </div>
 
         <p class="info-line">
-          포착 종목은 <strong>최신 스캔 스냅샷 가격</strong>으로 모의 매수됩니다 · <strong>매수 시 익일 +10% 스탑 잠금 + 5분봉 20선 이탈 자동매도</strong> 전략 기준 종목입니다.
+          포착 종목은 <strong>최신 스캔 스냅샷 가격</strong>으로 모의 매수됩니다 · <strong>매수 시 익일 max(+10% 잠금가, 20선) 청산 자동매도</strong> 전략 기준 종목입니다.
         </p>
 
         <div class="stock-list" id="scanList">
@@ -563,7 +563,7 @@
         </div>
         <p class="info-line">
           보유 종목은 <strong>최신 종가 스냅샷 가격</strong>으로 평가되고, <strong>전량 매도</strong>는 스냅샷 가격으로 즉시 처리됩니다.
-          (+10% 스탑 잠금·5분봉 20선 이탈 자동매도는 Pickle 앱의 미니앱에서 동작합니다.)
+          (max(+10% 잠금가, 20선) 청산 자동매도는 Pickle 앱의 미니앱에서 동작합니다.)
         </p>
         <div id="resetConfirm" class="hidden" style="background:var(--up-bg);padding:10px;border-radius:10px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
           <span style="font-size:12.5px;font-weight:700;color:var(--up);">시드머니 1,000만 원으로 초기화할까요?</span>
@@ -595,7 +595,7 @@
         <div class="strategy-chips">
           <span class="badge">시총 1,000억~5조</span>
           <span class="badge">신고가 근접 -5%</span>
-          <span class="badge">+10% 스탑 잠금 + 5분봉 20선 이탈</span>
+          <span class="badge">max(+10% 잠금가, 20선) 청산</span>
           <span class="badge">하루 추천주 1종목</span>
         </div>
         <p class="info-line">
