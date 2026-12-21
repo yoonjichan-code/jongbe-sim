@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:52 KST",
+  "updated_at": "2026-12-21 15:59 KST",
   "scan_date": "2026-12-21",
   "scan": {
     "matched": [
@@ -17,7 +17,7 @@
         "prev_52w_high": 32000,
         "prev_close": 28250,
         "price": 23250,
-        "tval_eok": 4431
+        "tval_eok": 4432
       },
       {
         "close_pct": 10.94,
@@ -90,14 +90,14 @@
       "tval_eok": 1435
     },
     "scanned_count": 13,
-    "updated_at": "15:52:19"
+    "updated_at": "15:59:46"
   },
   "backtest": {
-    "avg_ret": 2.82,
-    "cum_ret": 43.96,
-    "mdd": -11.25,
+    "avg_ret": 4.14,
+    "cum_ret": 115.45,
+    "mdd": -8.36,
     "ok": true,
-    "trade_count": 14,
+    "trade_count": 20,
     "trades": [
       {
         "code": "136540",
@@ -108,6 +108,16 @@
         "name": "윈스테크넷",
         "reason": "+10% 스탑 잠금(09:35)",
         "ret_pct": 9.8
+      },
+      {
+        "code": "437730",
+        "date": "20261216",
+        "entry": 79700,
+        "exit": 82200,
+        "high_pct": 5.17,
+        "name": "삼현",
+        "reason": "20선 이탈(11:00)",
+        "ret_pct": 2.94
       },
       {
         "code": "437730",
@@ -128,6 +138,26 @@
         "name": "지니언스",
         "reason": "20선 이탈(09:00)",
         "ret_pct": -4.38
+      },
+      {
+        "code": "053800",
+        "date": "20261211",
+        "entry": 215000,
+        "exit": 261000,
+        "high_pct": 6.56,
+        "name": "안랩",
+        "reason": "20선 이탈(12:20)",
+        "ret_pct": 21.2
+      },
+      {
+        "code": "263860",
+        "date": "20261209",
+        "entry": 66000,
+        "exit": 64800,
+        "high_pct": 6.52,
+        "name": "지니언스",
+        "reason": "20선 이탈(09:00)",
+        "ret_pct": -2.02
       },
       {
         "code": "053300",
@@ -171,6 +201,16 @@
       },
       {
         "code": "053800",
+        "date": "20261130",
+        "entry": 177100,
+        "exit": 180200,
+        "high_pct": 7.76,
+        "name": "안랩",
+        "reason": "20선 이탈(09:15)",
+        "ret_pct": 1.55
+      },
+      {
+        "code": "053800",
         "date": "20261126",
         "entry": 163300,
         "exit": 179630,
@@ -210,6 +250,26 @@
         "ret_pct": 9.8
       },
       {
+        "code": "042510",
+        "date": "20261014",
+        "entry": 18110,
+        "exit": 19921,
+        "high_pct": 7.02,
+        "name": "라온시큐어",
+        "reason": "+10% 스탑 잠금(09:30)",
+        "ret_pct": 9.8
+      },
+      {
+        "code": "042510",
+        "date": "20261012",
+        "entry": 16520,
+        "exit": 18172,
+        "high_pct": 12.19,
+        "name": "라온시큐어",
+        "reason": "+10% 스탑 잠금(09:45)",
+        "ret_pct": 9.8
+      },
+      {
         "code": "222800",
         "date": "20261006",
         "entry": 173900,
@@ -241,13 +301,14 @@
       }
     ],
     "universe_count": 35,
-    "win_rate": 57.1
+    "win_rate": 65.0
   },
   "backtest_params": {
     "exit_mode": "lock10_ma20",
     "fee_pct": 0.2,
     "high_filter": "near_high",
     "mcap_max_eok": 50000,
-    "mcap_min_eok": 1000
+    "mcap_min_eok": 1000,
+    "near_high_min_pct": -10.0
   }
 }
