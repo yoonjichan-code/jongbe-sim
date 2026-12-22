@@ -1,19 +1,29 @@
 {
   "backtest": {
-    "avg_ret": 5.42,
-    "cum_ret": 170.83,
+    "avg_ret": 4.71,
+    "cum_ret": 135.58,
     "mdd": -8.36,
     "ok": true,
     "trade_count": 20,
     "trades": [
       {
-        "code": "136540",
+        "code": "0012G0",
+        "date": "20261221",
+        "entry": 22150,
+        "exit": 21200,
+        "high_pct": 10.09,
+        "name": "다비오",
+        "reason": "20선 이탈(09:00)",
+        "ret_pct": -4.49
+      },
+      {
+        "code": "053800",
         "date": "20261218",
-        "entry": 25200,
-        "exit": 27720,
-        "high_pct": 13.37,
-        "name": "윈스테크넷",
-        "reason": "+10% 스탑 잠금(09:35)",
+        "entry": 322500,
+        "exit": 354750,
+        "high_pct": 5.97,
+        "name": "안랩",
+        "reason": "+10% 스탑 잠금(09:00)",
         "ret_pct": 9.8
       },
       {
@@ -167,16 +177,6 @@
         "ret_pct": 9.8
       },
       {
-        "code": "042510",
-        "date": "20261012",
-        "entry": 16520,
-        "exit": 18172,
-        "high_pct": 12.19,
-        "name": "라온시큐어",
-        "reason": "+10% 스탑 잠금(09:45)",
-        "ret_pct": 9.8
-      },
-      {
         "code": "222800",
         "date": "20261006",
         "entry": 173900,
@@ -208,7 +208,7 @@
       }
     ],
     "universe_count": 35,
-    "win_rate": 65.0
+    "win_rate": 60.0
   },
   "backtest_params": {
     "exit_mode": "lock10_ma20",
@@ -221,94 +221,78 @@
   "scan": {
     "matched": [
       {
-        "close_pct": -18.94,
-        "code": "0012G0",
-        "date": "20261221",
-        "high_pct": 10.09,
-        "high_price": 31100,
+        "close_pct": 1.31,
+        "code": "0091L0",
+        "date": "20261222",
+        "high_pct": 8.09,
+        "high_price": 90900,
         "is_new_high": false,
         "leader_label": "주도주 신고가 근접 종목",
         "market": "KOSDAQ",
-        "mcap_eok": 1924,
-        "name": "다비오",
-        "near_high_pct": -2.81,
-        "prev_52w_high": 32000,
-        "prev_close": 28250,
-        "price": 22900,
+        "mcap_eok": 9030,
+        "name": "엔키화이트햇",
+        "near_high_pct": -6.29,
+        "prev_52w_high": 97000,
+        "prev_close": 84100,
+        "price": 85200,
         "theme_label": "",
-        "tval_eok": 4454
+        "tval_eok": 5405
       },
       {
-        "close_pct": 10.94,
-        "code": "356680",
-        "date": "20261221",
-        "high_pct": 13.64,
-        "high_price": 33750,
+        "close_pct": 1.95,
+        "code": "053800",
+        "date": "20261222",
+        "high_pct": 7.36,
+        "high_price": 357500,
         "is_new_high": false,
         "market": "KOSDAQ",
-        "mcap_eok": 9405,
-        "name": "엑스게이트",
-        "near_high_pct": -5.06,
-        "prev_52w_high": 35550,
-        "prev_close": 29700,
-        "price": 32950,
-        "tval_eok": 1435
+        "mcap_eok": 37774,
+        "name": "안랩",
+        "near_high_pct": -9.49,
+        "prev_52w_high": 395000,
+        "prev_close": 333000,
+        "price": 339500,
+        "tval_eok": 2214
       },
       {
-        "close_pct": -4.62,
-        "code": "263860",
-        "date": "20261221",
-        "high_pct": 10.94,
-        "high_price": 72000,
+        "close_pct": -23.21,
+        "code": "480200",
+        "date": "20261222",
+        "high_pct": 5.99,
+        "high_price": 12560,
         "is_new_high": false,
         "market": "KOSDAQ",
-        "mcap_eok": 5620,
-        "name": "지니언스",
-        "near_high_pct": -7.34,
-        "prev_52w_high": 77700,
-        "prev_close": 64900,
-        "price": 61900,
-        "tval_eok": 1414
-      },
-      {
-        "close_pct": 9.1,
-        "code": "456010",
-        "date": "20261221",
-        "high_pct": 13.66,
-        "high_price": 41200,
-        "is_new_high": false,
-        "market": "KOSDAQ",
-        "mcap_eok": 5862,
-        "name": "아이씨티케이",
-        "near_high_pct": -7.73,
-        "prev_52w_high": 44650,
-        "prev_close": 36250,
-        "price": 39550,
-        "tval_eok": 1075
+        "mcap_eok": 1270,
+        "name": "인터엑스",
+        "near_high_pct": -45.86,
+        "prev_52w_high": 23200,
+        "prev_close": 11850,
+        "price": 9100,
+        "tval_eok": 1065
       }
     ],
     "ok": true,
     "recommended": {
-      "close_pct": -18.94,
-      "code": "0012G0",
-      "date": "20261221",
-      "high_pct": 10.09,
-      "high_price": 31100,
+      "close_pct": 1.31,
+      "code": "0091L0",
+      "date": "20261222",
+      "high_pct": 8.09,
+      "high_price": 90900,
       "is_new_high": false,
       "leader_label": "주도주 신고가 근접 종목",
       "market": "KOSDAQ",
-      "mcap_eok": 1924,
-      "name": "다비오",
-      "near_high_pct": -2.81,
-      "prev_52w_high": 32000,
-      "prev_close": 28250,
-      "price": 22900,
+      "mcap_eok": 9030,
+      "name": "엔키화이트햇",
+      "near_high_pct": -6.29,
+      "prev_52w_high": 97000,
+      "prev_close": 84100,
+      "price": 85200,
       "theme_label": "",
-      "tval_eok": 4454
+      "tval_eok": 5405
     },
-    "scanned_count": 13,
-    "updated_at": "16:20:04"
+    "scanned_count": 8,
+    "updated_at": "15:21:22"
   },
-  "scan_date": "2026-12-21",
-  "updated_at": "2026-12-21 16:20 KST"
+  "scan_date": "2026-12-22",
+  "updated_at": "2026-12-22 15:21 KST"
 }
