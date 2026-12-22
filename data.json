@@ -1,10 +1,10 @@
 {
   "backtest": {
-    "avg_ret": 4.71,
-    "cum_ret": 135.58,
+    "avg_ret": 4.95,
+    "cum_ret": 158.67,
     "mdd": -8.36,
     "ok": true,
-    "trade_count": 20,
+    "trade_count": 21,
     "trades": [
       {
         "code": "0012G0",
@@ -17,13 +17,13 @@
         "ret_pct": -4.49
       },
       {
-        "code": "053800",
+        "code": "136540",
         "date": "20261218",
-        "entry": 322500,
-        "exit": 354750,
-        "high_pct": 5.97,
-        "name": "안랩",
-        "reason": "+10% 스탑 잠금(09:00)",
+        "entry": 25200,
+        "exit": 27720,
+        "high_pct": 13.37,
+        "name": "윈스테크넷",
+        "reason": "+10% 스탑 잠금(09:35)",
         "ret_pct": 9.8
       },
       {
@@ -177,6 +177,16 @@
         "ret_pct": 9.8
       },
       {
+        "code": "042510",
+        "date": "20261012",
+        "entry": 16520,
+        "exit": 18172,
+        "high_pct": 12.19,
+        "name": "라온시큐어",
+        "reason": "+10% 스탑 잠금(09:45)",
+        "ret_pct": 9.8
+      },
+      {
         "code": "222800",
         "date": "20261006",
         "entry": 173900,
@@ -207,8 +217,8 @@
         "ret_pct": 3.99
       }
     ],
-    "universe_count": 35,
-    "win_rate": 60.0
+    "universe_count": 38,
+    "win_rate": 61.9
   },
   "backtest_params": {
     "exit_mode": "lock10_ma20",
@@ -221,78 +231,94 @@
   "scan": {
     "matched": [
       {
-        "close_pct": 1.31,
+        "close_pct": 2.5,
         "code": "0091L0",
         "date": "20261222",
         "high_pct": 8.09,
         "high_price": 90900,
         "is_new_high": false,
-        "leader_label": "주도주 신고가 근접 종목",
         "market": "KOSDAQ",
-        "mcap_eok": 9030,
+        "mcap_eok": 9136,
         "name": "엔키화이트햇",
         "near_high_pct": -6.29,
         "prev_52w_high": 97000,
         "prev_close": 84100,
-        "price": 85200,
-        "theme_label": "",
-        "tval_eok": 5405
+        "price": 86200,
+        "tval_eok": 5663
       },
       {
-        "close_pct": 1.95,
+        "close_pct": 5.56,
         "code": "053800",
         "date": "20261222",
         "high_pct": 7.36,
         "high_price": 357500,
         "is_new_high": false,
         "market": "KOSDAQ",
-        "mcap_eok": 37774,
+        "mcap_eok": 39110,
         "name": "안랩",
         "near_high_pct": -9.49,
         "prev_52w_high": 395000,
         "prev_close": 333000,
-        "price": 339500,
-        "tval_eok": 2214
+        "price": 351500,
+        "tval_eok": 2477
       },
       {
-        "close_pct": -23.21,
+        "close_pct": -25.06,
         "code": "480200",
         "date": "20261222",
         "high_pct": 5.99,
         "high_price": 12560,
         "is_new_high": false,
         "market": "KOSDAQ",
-        "mcap_eok": 1270,
+        "mcap_eok": 1240,
         "name": "인터엑스",
         "near_high_pct": -45.86,
         "prev_52w_high": 23200,
         "prev_close": 11850,
-        "price": 9100,
-        "tval_eok": 1065
+        "price": 8880,
+        "tval_eok": 1140
+      },
+      {
+        "close_pct": -8.06,
+        "code": "340450",
+        "date": "20261222",
+        "high_pct": 8.78,
+        "high_price": 16470,
+        "is_new_high": true,
+        "leader_label": "주도주 신고가 종목",
+        "market": "KOSDAQ",
+        "mcap_eok": 3292,
+        "name": "지씨지놈",
+        "near_high_pct": 8.78,
+        "prev_52w_high": 15140,
+        "prev_close": 15140,
+        "price": 13920,
+        "theme_label": "",
+        "tval_eok": 1041
       }
     ],
     "ok": true,
     "recommended": {
-      "close_pct": 1.31,
-      "code": "0091L0",
+      "close_pct": -8.06,
+      "code": "340450",
       "date": "20261222",
-      "high_pct": 8.09,
-      "high_price": 90900,
-      "is_new_high": false,
-      "leader_label": "주도주 신고가 근접 종목",
+      "high_pct": 8.78,
+      "high_price": 16470,
+      "is_new_high": true,
+      "leader_label": "주도주 신고가 종목",
       "market": "KOSDAQ",
-      "mcap_eok": 9030,
-      "name": "엔키화이트햇",
-      "near_high_pct": -6.29,
-      "prev_52w_high": 97000,
-      "prev_close": 84100,
-      "price": 85200,
+      "mcap_eok": 3292,
+      "name": "지씨지놈",
+      "near_high_pct": 8.78,
+      "prev_52w_high": 15140,
+      "prev_close": 15140,
+      "price": 13920,
       "theme_label": "",
-      "tval_eok": 5405
+      "tval_eok": 1041
     },
-    "scanned_count": 8,
-    "updated_at": "15:21:22"
+    "scanned_count": 9,
+    "updated_at": "23:51:34"
   },
   "scan_date": "2026-12-22",
-  "updated_at": "2026-12-22 15:21 KST"
+  "updated_at": "2026-12-22 23:51 KST"
 }
