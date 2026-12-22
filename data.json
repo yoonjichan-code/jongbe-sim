@@ -8,21 +8,37 @@
     "cum_ret": 208.38,
     "mdd": 0.0,
     "regime": "BEAR",
+    "regime_detail": "BOTH",
     "kospi_date": "20261222",
     "kospi_close": 5173.41,
     "kospi_52w_high": 9385.59,
+    "kospi_52w_low": 4186.95,
     "kospi_drop_pct": -44.88,
+    "kospi_rise_pct": 23.56,
     "open_gap_limit_pct": 1.5,
+    "bet_ratio": 1.0,
+    "bet_pct": 100,
     "regime_source": "naver_fchart",
     "regime_switch": {
+      "bear_bet_pct": 50,
       "bear_drop_pct": -10.0,
       "bear_max_open_gap_pct": 1.5,
+      "both_bet_pct": 100,
+      "both_max_open_gap_pct": 1.5,
+      "bull_bet_pct": 100,
       "bull_max_open_gap_pct": 6.0,
-      "priority": "bear_first",
+      "bull_rise_pct": 10.0,
+      "fallback": "BEAR (gap <= +1.5% · bet 50%)",
+      "name": "S2+ 3장세 베팅 비중",
+      "neutral_bet_pct": 100,
+      "neutral_max_open_gap_pct": 6.0,
+      "priority": "both_bear_bull_neutral",
       "window_days": 240
     },
     "trades": [
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "136540",
         "date": "20261218",
         "disparity_pct": 53.81,
@@ -34,9 +50,12 @@
         "open_gap_pct": -3.29,
         "reason": "+10% 스탑 잠금(09:35)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 9.8
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "053800",
         "date": "20261216",
         "disparity_pct": 35.02,
@@ -48,9 +67,12 @@
         "open_gap_pct": 0.73,
         "reason": "20선 이탈(12:20)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 20.0
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "053800",
         "date": "20261211",
         "disparity_pct": 36.33,
@@ -62,9 +84,12 @@
         "open_gap_pct": -4.68,
         "reason": "20선 이탈(12:20)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 21.2
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "053800",
         "date": "20261130",
         "disparity_pct": 46.0,
@@ -76,9 +101,12 @@
         "open_gap_pct": 0.11,
         "reason": "20선 이탈(09:15)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 1.55
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "263860",
         "date": "20261127",
         "disparity_pct": 26.72,
@@ -90,9 +118,12 @@
         "open_gap_pct": 0.87,
         "reason": "20선 이탈(13:25)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 18.4
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "053800",
         "date": "20261126",
         "disparity_pct": 41.26,
@@ -104,9 +135,12 @@
         "open_gap_pct": -2.03,
         "reason": "+10% 스탑 잠금(09:15)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 9.8
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "263860",
         "date": "20261117",
         "disparity_pct": 39.93,
@@ -118,9 +152,12 @@
         "open_gap_pct": -1.01,
         "reason": "20선 이탈(10:15)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 10.59
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "263860",
         "date": "20261113",
         "disparity_pct": 38.02,
@@ -132,9 +169,12 @@
         "open_gap_pct": -1.8,
         "reason": "+10% 스탑 잠금(09:05)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 9.8
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "042510",
         "date": "20261012",
         "disparity_pct": 37.76,
@@ -146,9 +186,12 @@
         "open_gap_pct": 0.26,
         "reason": "+10% 스탑 잠금(09:45)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 9.8
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "222800",
         "date": "20261002",
         "disparity_pct": 25.3,
@@ -160,9 +203,12 @@
         "open_gap_pct": 1.06,
         "reason": "20선 이탈(11:30)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 5.5
       },
       {
+        "bet_pct": 100,
+        "bet_ratio": 1.0,
         "code": "222800",
         "date": "20261001",
         "disparity_pct": 19.86,
@@ -174,6 +220,7 @@
         "open_gap_pct": -0.8,
         "reason": "20선 이탈(11:20)",
         "regime": "BEAR",
+        "regime_detail": "BOTH",
         "ret_pct": 3.99
       }
     ]
@@ -188,18 +235,26 @@
     "mcap_max_eok": 50000,
     "mcap_min_eok": 1000,
     "near_high_min_pct": -5.0,
-    "open_gap_filter": "(signal open / prev close - 1) <= regime gap limit  [S2) 코스피 장세 스위칭: BEAR(하락장) <= +1.5% / BULL·중립 <= +6.0%]",
+    "open_gap_filter": "(signal open / prev close - 1) <= regime gap limit  [S2+ 3장세: BOTH·BEAR ≤ +1.5% / BULL·NEUTRAL ≤ +6.0%]",
+    "bet_ratio_filter": "cumulative equity *= 1 + (bet_ratio * ret_pct / 100)  [S2+ 베팅 비중: BOTH 100% / BEAR 50% / BULL·NEUTRAL 100%]",
     "regime_switch": {
-      "name": "S2) 코스피 장세 스위칭 [하락우선]",
-      "index": "KOSPI",
-      "index_daily_source": "naver_fchart KOSPI → yahoo ^KS11 fallback",
-      "window_days": 240,
-      "priority": "bear_first",
+      "bear_bet_pct": 50,
       "bear_drop_pct": -10.0,
       "bear_max_open_gap_pct": 1.5,
+      "both_bet_pct": 100,
+      "both_max_open_gap_pct": 1.5,
+      "bull_bet_pct": 100,
       "bull_max_open_gap_pct": 6.0,
-      "rule": "코스피 종가 <= 최근 240거래일 최고가 * 0.90 (고점 대비 -10.0% 이하) → BEAR, 시가갭 <= +1.5% / 그 외(BULL·중립) → 시가갭 <= +6.0% / 고점 -10%↓와 저점 +10%↑가 겹치면 하락(BEAR) 우선 / 코스피 조회 실패 시 보수적으로 BEAR(1.5%) fallback",
-      "fallback": "BEAR 1.5% (regime_source=fallback)"
+      "bull_rise_pct": 10.0,
+      "fallback": "BEAR (gap <= +1.5% · bet 50%, regime_source=fallback)",
+      "name": "S2+ 3장세 베팅 비중",
+      "neutral_bet_pct": 100,
+      "neutral_max_open_gap_pct": 6.0,
+      "priority": "both_bear_bull_neutral",
+      "window_days": 240,
+      "index": "KOSPI",
+      "index_daily_source": "naver_fchart KOSPI → yahoo ^KS11 fallback",
+      "rule": "코스피 240거래일 고가(hi52)·저가(lo52) 기준: is_bear=close<=hi52*0.90, is_bull=close>=lo52*1.10 → BOTH(중복장: 둘 다) 갭≤+1.5%·베팅 100% / BEAR(순수 하락장: is_bear만) 갭≤+1.5%·베팅 50% / BULL(상승장)·NEUTRAL(중립): not is_bear → 갭≤+6.0%·베팅 100% / 조회 실패 시 보수적으로 BEAR(갭≤+1.5%·베팅 50%) fallback"
     }
   },
   "scan": {
@@ -207,22 +262,32 @@
     "scanned_count": 9,
     "matched": [],
     "recommended": null,
-    "updated_at": "05:43:22",
+    "updated_at": "06:24:36",
     "regime": "BEAR",
+    "regime_detail": "BOTH",
     "kospi_date": "20261222",
     "kospi_close": 5173.41,
     "kospi_52w_high": 9385.59,
+    "kospi_52w_low": 4186.95,
     "kospi_drop_pct": -44.88,
+    "kospi_rise_pct": 23.56,
     "open_gap_limit_pct": 1.5,
+    "bet_ratio": 1.0,
+    "bet_pct": 100,
     "regime_source": "naver_fchart"
   },
   "scan_date": "2026-12-22",
-  "updated_at": "2026-12-23 05:43 KST",
+  "updated_at": "2026-12-23 06:25 KST",
   "regime": "BEAR",
+  "regime_detail": "BOTH",
   "kospi_date": "20261222",
   "kospi_close": 5173.41,
   "kospi_52w_high": 9385.59,
+  "kospi_52w_low": 4186.95,
   "kospi_drop_pct": -44.88,
+  "kospi_rise_pct": 23.56,
   "open_gap_limit_pct": 1.5,
+  "bet_ratio": 1.0,
+  "bet_pct": 100,
   "regime_source": "naver_fchart"
 }

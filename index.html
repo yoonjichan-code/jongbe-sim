@@ -89,6 +89,14 @@
       background: var(--up-bg);
       color: var(--up);
     }
+    .badge-both {
+      background: var(--gold-bg);
+      color: var(--gold-text);
+    }
+    .badge-neutral {
+      background: var(--pill);
+      color: var(--muted);
+    }
     .header-note {
       margin-top: 10px;
       padding: 8px 11px;
@@ -469,7 +477,7 @@
       </div>
       <div class="header-note" id="headerNote">
         매일 장 마감(15:20) 최신 스캔·백테스트가 반영됩니다 · 모의투자는 내 브라우저에 저장됩니다
-        <span class="sub">S2) 코스피 장세 스위칭 [하락우선]: 52주 고가 대비 -10% 이하(하락장)면 시가갭 ≤ +1.5% · 그 외(상승장·중립)는 시가갭 ≤ +6.0% · 겹치면 하락장 우선 · 모의투자·연구용이며 투자 권유가 아닙니다.</span>
+        <span class="sub">S2+ 3장세 베팅 비중: 52주 고가 대비 -10% 이하(하락장 ↓) · 저점 대비 +10% 이상(상승 확인 ↑) → 🔥 중복장(↓↑) 갭 ≤ +1.5%·베팅 100% / 📉 순수 하락장 갭 ≤ +1.5%·베팅 50% / 📈 상승장·중립 갭 ≤ +6.0%·베팅 100% · 조회 실패 시 하락장(50%) 보수 적용 · 모의투자·연구용이며 투자 권유가 아닙니다.</span>
       </div>
       <div class="equity-grid">
         <div>
@@ -509,7 +517,7 @@
       <div class="card">
         <div class="card-title">
           <span>조건검색식 설정</span>
-          <span class="badge">ETF·리츠·스팩·우선주 제외 · 이격도 &lt; +55% · S2) 장세 스위칭 갭(하락장 ≤ +1.5% / 상승장 ≤ +6.0%)</span>
+          <span class="badge">ETF·리츠·스팩·우선주 제외 · 이격도 &lt; +55% · S2+ 3장세 갭(중복·하락 ≤ +1.5% / 상승·중립 ≤ +6.0%) · 베팅 비중(중복·상승·중립 100% / 순수 하락 50%)</span>
         </div>
         <div class="cond-grid">
           <div class="field">
@@ -534,7 +542,7 @@
           </div>
         </div>
         <p class="info-line">
-          공통 필터: 일봉 <strong>20거래일 이상</strong>(신규 상장주 제외) + <strong>당일 종가 &gt; 일봉 20일선</strong> + <strong>일봉 20일선 이격도 &lt; +55%</strong> + <strong>S2) 코스피 장세 스위칭 시가갭</strong>(하락장 ≤ +1.5% · 상승장·중립 ≤ +6.0%; 코스피 종가가 240거래일 최고가 대비 -10% 이하면 하락장, 겹치면 하락 우선) (시가 ÷ 전일 종가 − 1)
+          공통 필터: 일봉 <strong>20거래일 이상</strong>(신규 상장주 제외) + <strong>당일 종가 &gt; 일봉 20일선</strong> + <strong>일봉 20일선 이격도 &lt; +55%</strong> + <strong>S2+ 코스피 3장세 스위칭 시가갭</strong>(중복장·순수 하락장 ≤ +1.5% · 상승장·중립 ≤ +6.0%; 코스피 종가가 240거래일 최고가 대비 -10% 이하=하락장, 최저가 대비 +10% 이상=상승 확인, 둘 다면 중복장) (시가 ÷ 전일 종가 − 1)
         </p>
         <button class="btn btn-primary" id="btnScan">🔍 이 조건으로 최신 스캔 결과 걸러보기</button>
       </div>
@@ -548,6 +556,7 @@
           </div>
         </div>
 
+        <p class="info-line" id="betGuide">💰 현재 장세 권장 베팅 비중 확인 중...</p>
         <div class="budget-bar" id="budgetBar"></div>
         <div class="custom-budget">
           <span id="customLabel">직접 입력 (만 원):</span>
@@ -609,13 +618,13 @@
         <div class="strategy-chips">
           <span class="badge">시총 1,000억~5조</span>
           <span class="badge">일봉 20거래일↑ · 종가 &gt; 20일선</span>
-          <span class="badge">이격도 &lt; +55% · S2) 장세 스위칭 갭(하락장 ≤ +1.5% / 상승장 ≤ +6.0%)</span>
+          <span class="badge">이격도 &lt; +55% · S2+ 3장세 갭(중복·하락 ≤ +1.5% / 상승·중립 ≤ +6.0%) · 베팅 비중(순수 하락 50%)</span>
           <span class="badge">신고가 근접 -5% (당일 고가 기준)</span>
           <span class="badge">max(+10% 잠금가, 20선) 청산</span>
           <span class="badge">하루 추천주 1종목</span>
         </div>
         <p class="info-line">
-          공개 웹앱은 기본 전략의 백테스트 결과를 매일 장 마감 후 갱신된 <strong>data.json</strong>에서 불러옵니다. 백테스트는 각 신호일 날짜 당시의 코스피 장세로 시가갭 한도를 스위칭합니다(하락장 ≤ +1.5% · 상승장·중립 ≤ +6.0%).
+          공개 웹앱은 기본 전략의 백테스트 결과를 매일 장 마감 후 갱신된 <strong>data.json</strong>에서 불러옵니다. 백테스트는 각 신호일 날짜 당시의 코스피 3장세로 시가갭 한도(중복·순수 하락 ≤ +1.5% · 상승·중립 ≤ +6.0%)와 베팅 비중(중복·상승·중립 100% · 순수 하락 50%)을 적용해 복리 수익률을 계산합니다.
         </p>
         <div class="refresh-row">
           <button class="btn btn-primary" id="btnBacktest" style="width:auto;">↻ 최신 데이터 다시 불러오기</button>
@@ -826,17 +835,27 @@
     function renderRegime(r) {
       const el = document.getElementById("regimeBadge");
       if (!el || !r) return;
-      const isBear = (r.regime || "BEAR") === "BEAR";
+      const detail = r.regime_detail || r.regime || "BEAR";
+      const isBoth = detail === "BOTH";
+      const isBear = detail === "BEAR";
+      const isBull = detail === "BULL";
+      const label = isBoth ? "🔥 중복장" : isBear ? "📉 하락장" : isBull ? "📈 상승장" : "➖ 중립";
       const hasDrop = r.kospi_drop_pct !== null && r.kospi_drop_pct !== undefined && !isNaN(Number(r.kospi_drop_pct));
       const dropTxt = hasDrop ? ` · 52주 고가 ${Number(r.kospi_drop_pct).toFixed(1)}%` : "";
       const limit = r.open_gap_limit_pct !== undefined && r.open_gap_limit_pct !== null
         ? Number(r.open_gap_limit_pct).toFixed(1)
-        : (isBear ? "1.5" : "6.0");
+        : (isBear || isBoth ? "1.5" : "6.0");
+      const bet = r.bet_pct !== undefined && r.bet_pct !== null
+        ? Number(r.bet_pct)
+        : (isBear ? 50 : 100);
       const fb = r.regime_source === "fallback" ? " (조회 실패 보수 적용)" : "";
-      el.textContent = isBear
-        ? `📉 하락장${dropTxt}${fb} → 갭 ≤ +${limit}%`
-        : `📈 상승장${dropTxt} → 갭 ≤ +${limit}%`;
-      el.className = "badge mono " + (isBear ? "badge-bear" : "badge-bull");
+      el.textContent = `${label}${dropTxt}${fb} → 갭 ≤ +${limit}% · 베팅 ${bet}%`;
+      el.className = "badge mono " + (isBoth ? "badge-both" : isBear ? "badge-bear" : isBull ? "badge-bull" : "badge-neutral");
+      const guide = document.getElementById("betGuide");
+      if (guide) {
+        const desc = isBoth ? "중복장(하락장 + 저점 대비 +10% 이상)" : isBear ? "순수 하락장" : isBull ? "상승장" : "중립";
+        guide.innerHTML = `💰 현재 장세 <strong>${desc}</strong> 권장 베팅 비중: <strong>${bet}%</strong> · 시가갭 ≤ +${limit}% — 가용예산의 ${bet}%까지 베팅`;
+      }
     }
 
     // ---------- Scan results (from data.json snapshot) ----------
@@ -1082,7 +1101,7 @@
         row.innerHTML = `
           <div class="stock-left">
             <div class="stock-name">${esc(t.name)} <span class="badge mono">${esc(dateDot(t.date))}</span></div>
-            <div class="stock-sub mono">매수 ${fmt(t.entry)} → 매도 ${fmt(t.exit)} (${esc(t.reason)})${t.disparity_pct !== undefined ? ` · 이격도 ${t.disparity_pct >= 0 ? "+" : ""}${Number(t.disparity_pct).toFixed(2)}% · 갭 ${t.open_gap_pct >= 0 ? "+" : ""}${Number(t.open_gap_pct).toFixed(2)}%` : ""}${t.regime ? ` · 장세 ${t.regime} ≤ +${Number(t.open_gap_limit_pct).toFixed(1)}%` : ""}</div>
+            <div class="stock-sub mono">매수 ${fmt(t.entry)} → 매도 ${fmt(t.exit)} (${esc(t.reason)})${t.disparity_pct !== undefined ? ` · 이격도 ${t.disparity_pct >= 0 ? "+" : ""}${Number(t.disparity_pct).toFixed(2)}% · 갭 ${t.open_gap_pct >= 0 ? "+" : ""}${Number(t.open_gap_pct).toFixed(2)}%` : ""}${t.regime ? ` · 장세 ${t.regime_detail || t.regime} ≤ +${Number(t.open_gap_limit_pct).toFixed(1)}% · 베팅 ${t.bet_pct !== undefined ? t.bet_pct : 100}%` : ""}</div>
           </div>
           <div class="price-box">
             <div class="price-main mono ${cls}">${t.ret_pct >= 0 ? "+" : ""}${Number(t.ret_pct).toFixed(2)}%</div>
