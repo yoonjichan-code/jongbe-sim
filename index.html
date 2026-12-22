@@ -498,7 +498,7 @@
       <div class="card">
         <div class="card-title">
           <span>조건검색식 설정</span>
-          <span class="badge">ETF·리츠·스팩·우선주 제외</span>
+          <span class="badge">ETF·리츠·스팩·우선주 제외 · 이격도 &lt; +55% · 시가갭 ≤ +1.5%</span>
         </div>
         <div class="cond-grid">
           <div class="field">
@@ -522,6 +522,9 @@
             <input type="number" step="100" id="minTval" value="1000" />
           </div>
         </div>
+        <p class="info-line">
+          공통 필터: 일봉 <strong>20거래일 이상</strong>(신규 상장주 제외) + <strong>당일 종가 &gt; 일봉 20일선</strong> + <strong>일봉 20일선 이격도 &lt; +55%</strong> + <strong>당일 시가갭 ≤ +1.5%</strong>(시가 ÷ 전일 종가 − 1)
+        </p>
         <button class="btn btn-primary" id="btnScan">🔍 이 조건으로 최신 스캔 결과 걸러보기</button>
       </div>
 
@@ -594,6 +597,8 @@
         </div>
         <div class="strategy-chips">
           <span class="badge">시총 1,000억~5조</span>
+          <span class="badge">일봉 20거래일↑ · 종가 &gt; 20일선</span>
+          <span class="badge">이격도 &lt; +55% · 시가갭 ≤ +1.5%</span>
           <span class="badge">신고가 근접 -5% (당일 고가 기준)</span>
           <span class="badge">max(+10% 잠금가, 20선) 청산</span>
           <span class="badge">하루 추천주 1종목</span>
@@ -880,7 +885,7 @@
           <div class="stock-left">
             <div class="stock-name">${esc(s.name)} <span class="badge mono">${esc(s.code)}</span> ${highTag}</div>
             <div class="stock-sub mono">${esc(s.market)} · 시총 ${fmt(s.mcap_eok)}억 · 대금 ${fmt(s.tval_eok)}억</div>
-            <div class="stock-sub mono up">고가 +${Number(s.high_pct).toFixed(2)}% (${fmt(s.high_price)}원)</div>
+            <div class="stock-sub mono up">고가 +${Number(s.high_pct).toFixed(2)}% (${fmt(s.high_price)}원)${s.disparity_pct !== undefined ? ` · 이격도 ${s.disparity_pct >= 0 ? "+" : ""}${Number(s.disparity_pct).toFixed(2)}% · 시가갭 ${s.open_gap_pct >= 0 ? "+" : ""}${Number(s.open_gap_pct).toFixed(2)}%` : ""}</div>
           </div>
           <div class="stock-right">
             <div class="price-box">
@@ -1050,7 +1055,7 @@
         row.innerHTML = `
           <div class="stock-left">
             <div class="stock-name">${esc(t.name)} <span class="badge mono">${esc(dateDot(t.date))}</span></div>
-            <div class="stock-sub mono">매수 ${fmt(t.entry)} → 매도 ${fmt(t.exit)} (${esc(t.reason)})</div>
+            <div class="stock-sub mono">매수 ${fmt(t.entry)} → 매도 ${fmt(t.exit)} (${esc(t.reason)})${t.disparity_pct !== undefined ? ` · 이격도 ${t.disparity_pct >= 0 ? "+" : ""}${Number(t.disparity_pct).toFixed(2)}% · 갭 ${t.open_gap_pct >= 0 ? "+" : ""}${Number(t.open_gap_pct).toFixed(2)}%` : ""}</div>
           </div>
           <div class="price-box">
             <div class="price-main mono ${cls}">${t.ret_pct >= 0 ? "+" : ""}${Number(t.ret_pct).toFixed(2)}%</div>

@@ -1,286 +1,167 @@
 {
   "backtest": {
-    "avg_ret": 5.42,
-    "cum_ret": 170.83,
-    "mdd": -8.36,
+    "avg_ret": 10.95,
+    "cum_ret": 208.38,
+    "mdd": 0.0,
     "ok": true,
-    "trade_count": 20,
+    "trade_count": 11,
     "trades": [
       {
         "code": "136540",
         "date": "20261218",
+        "disparity_pct": 53.81,
         "entry": 25200,
         "exit": 27720,
         "high_pct": 13.37,
         "name": "윈스테크넷",
+        "open_gap_pct": -3.29,
         "reason": "+10% 스탑 잠금(09:35)",
         "ret_pct": 9.8
       },
       {
         "code": "053800",
         "date": "20261216",
+        "disparity_pct": 35.02,
         "entry": 245000,
         "exit": 294500,
         "high_pct": 8.0,
         "name": "안랩",
+        "open_gap_pct": 0.73,
         "reason": "20선 이탈(12:20)",
         "ret_pct": 20.0
       },
       {
-        "code": "437730",
-        "date": "20261215",
-        "entry": 87000,
-        "exit": 86500,
-        "high_pct": 5.41,
-        "name": "삼현",
-        "reason": "20선 이탈(10:00)",
-        "ret_pct": -0.77
-      },
-      {
-        "code": "263860",
-        "date": "20261214",
-        "entry": 74200,
-        "exit": 71100,
-        "high_pct": 14.1,
-        "name": "지니언스",
-        "reason": "20선 이탈(09:00)",
-        "ret_pct": -4.38
-      },
-      {
         "code": "053800",
         "date": "20261211",
+        "disparity_pct": 36.33,
         "entry": 215000,
         "exit": 261000,
         "high_pct": 6.56,
         "name": "안랩",
+        "open_gap_pct": -4.68,
         "reason": "20선 이탈(12:20)",
         "ret_pct": 21.2
       },
       {
-        "code": "263860",
-        "date": "20261209",
-        "entry": 66000,
-        "exit": 64800,
-        "high_pct": 6.52,
-        "name": "지니언스",
-        "reason": "20선 이탈(09:00)",
-        "ret_pct": -2.02
-      },
-      {
-        "code": "053300",
-        "date": "20261208",
-        "entry": 11030,
-        "exit": 11110,
-        "high_pct": 8.96,
-        "name": "한국정보인증",
-        "reason": "20선 이탈(09:20)",
-        "ret_pct": 0.53
-      },
-      {
-        "code": "356680",
-        "date": "20261207",
-        "entry": 34000,
-        "exit": 31700,
-        "high_pct": 12.32,
-        "name": "엑스게이트",
-        "reason": "20선 이탈(09:00)",
-        "ret_pct": -6.96
-      },
-      {
-        "code": "263860",
-        "date": "20261203",
-        "entry": 51900,
-        "exit": 57090,
-        "high_pct": 14.13,
-        "name": "지니언스",
-        "reason": "+10% 스탑 잠금(09:30)",
-        "ret_pct": 9.8
-      },
-      {
-        "code": "053800",
-        "date": "20261201",
-        "entry": 184800,
-        "exit": 179600,
-        "high_pct": 11.01,
-        "name": "안랩",
-        "reason": "20선 이탈(09:00)",
-        "ret_pct": -3.01
-      },
-      {
         "code": "053800",
         "date": "20261130",
+        "disparity_pct": 46.0,
         "entry": 177100,
         "exit": 180200,
         "high_pct": 7.76,
         "name": "안랩",
+        "open_gap_pct": 0.11,
         "reason": "20선 이탈(09:15)",
         "ret_pct": 1.55
       },
       {
         "code": "263860",
         "date": "20261127",
+        "disparity_pct": 26.72,
         "entry": 40850,
         "exit": 48450,
         "high_pct": 8.73,
         "name": "지니언스",
+        "open_gap_pct": 0.87,
         "reason": "20선 이탈(13:25)",
         "ret_pct": 18.4
       },
       {
         "code": "053800",
         "date": "20261126",
+        "disparity_pct": 41.26,
         "entry": 163300,
         "exit": 179630,
         "high_pct": 10.77,
         "name": "안랩",
+        "open_gap_pct": -2.03,
         "reason": "+10% 스탑 잠금(09:15)",
         "ret_pct": 9.8
       },
       {
         "code": "263860",
         "date": "20261117",
+        "disparity_pct": 39.93,
         "entry": 36600,
         "exit": 40550,
         "high_pct": 10.5,
         "name": "지니언스",
+        "open_gap_pct": -1.01,
         "reason": "20선 이탈(10:15)",
         "ret_pct": 10.59
       },
       {
         "code": "263860",
-        "date": "20261116",
-        "entry": 34750,
-        "exit": 33950,
-        "high_pct": 12.01,
-        "name": "지니언스",
-        "reason": "20선 이탈(09:00)",
-        "ret_pct": -2.5
-      },
-      {
-        "code": "263860",
         "date": "20261113",
+        "disparity_pct": 38.02,
         "entry": 34150,
         "exit": 37565,
         "high_pct": 9.46,
         "name": "지니언스",
+        "open_gap_pct": -1.8,
         "reason": "+10% 스탑 잠금(09:05)",
         "ret_pct": 9.8
       },
       {
         "code": "042510",
         "date": "20261012",
+        "disparity_pct": 37.76,
         "entry": 16520,
         "exit": 18172,
         "high_pct": 12.19,
         "name": "라온시큐어",
+        "open_gap_pct": 0.26,
         "reason": "+10% 스탑 잠금(09:45)",
         "ret_pct": 9.8
       },
       {
         "code": "222800",
-        "date": "20261006",
-        "entry": 173900,
-        "exit": 169500,
-        "high_pct": 7.29,
-        "name": "심텍",
-        "reason": "20선 이탈(09:00)",
-        "ret_pct": -2.73
-      },
-      {
-        "code": "222800",
         "date": "20261002",
+        "disparity_pct": 25.3,
         "entry": 170200,
         "exit": 179900,
         "high_pct": 6.88,
         "name": "심텍",
+        "open_gap_pct": 1.06,
         "reason": "20선 이탈(11:30)",
         "ret_pct": 5.5
       },
       {
         "code": "222800",
         "date": "20261001",
+        "disparity_pct": 19.86,
         "entry": 160000,
         "exit": 166700,
         "high_pct": 6.38,
         "name": "심텍",
+        "open_gap_pct": -0.8,
         "reason": "20선 이탈(11:20)",
         "ret_pct": 3.99
       }
     ],
     "universe_count": 38,
-    "win_rate": 65.0
+    "win_rate": 100.0
   },
   "backtest_params": {
     "daily_ma_filter": "close > daily MA20 (20 trading days incl. signal day); min 20 daily bars",
+    "disparity_filter": "(signal close / signal daily MA20 - 1) < 0.55  [일봉 20일선 이격도 < +55%]",
     "exit_mode": "lock10_ma20",
     "fee_pct": 0.2,
     "high_filter": "near_high",
+    "max_disparity_20d_pct": 55.0,
+    "max_open_gap_pct": 1.5,
     "mcap_max_eok": 50000,
     "mcap_min_eok": 1000,
-    "near_high_min_pct": -5.0
+    "near_high_min_pct": -5.0,
+    "open_gap_filter": "(signal open / prev close - 1) <= 0.015  [당일 시가갭 <= +1.5%, prev close > 0]"
   },
   "scan": {
-    "matched": [
-      {
-        "close_pct": 5.56,
-        "code": "053800",
-        "daily_ma20": 224610.0,
-        "date": "20261222",
-        "high_pct": 7.36,
-        "high_price": 357500,
-        "is_new_high": false,
-        "market": "KOSDAQ",
-        "mcap_eok": 39110,
-        "name": "안랩",
-        "near_high_pct": -9.49,
-        "prev_52w_high": 395000,
-        "prev_close": 333000,
-        "price": 351500,
-        "tval_eok": 2477
-      },
-      {
-        "close_pct": -8.06,
-        "code": "340450",
-        "daily_ma20": 11008.0,
-        "date": "20261222",
-        "high_pct": 8.78,
-        "high_price": 16470,
-        "is_new_high": true,
-        "leader_label": "주도주 신고가 종목",
-        "market": "KOSDAQ",
-        "mcap_eok": 3292,
-        "name": "지씨지놈",
-        "near_high_pct": 8.78,
-        "prev_52w_high": 15140,
-        "prev_close": 15140,
-        "price": 13920,
-        "theme_label": "",
-        "tval_eok": 1041
-      }
-    ],
+    "matched": [],
     "ok": true,
-    "recommended": {
-      "close_pct": -8.06,
-      "code": "340450",
-      "daily_ma20": 11008.0,
-      "date": "20261222",
-      "high_pct": 8.78,
-      "high_price": 16470,
-      "is_new_high": true,
-      "leader_label": "주도주 신고가 종목",
-      "market": "KOSDAQ",
-      "mcap_eok": 3292,
-      "name": "지씨지놈",
-      "near_high_pct": 8.78,
-      "prev_52w_high": 15140,
-      "prev_close": 15140,
-      "price": 13920,
-      "theme_label": "",
-      "tval_eok": 1041
-    },
+    "recommended": null,
     "scanned_count": 9,
-    "updated_at": "00:32:01"
+    "updated_at": "04:58:20"
   },
   "scan_date": "2026-12-22",
-  "updated_at": "2026-12-23 00:33 KST"
+  "updated_at": "2026-12-23 04:58 KST"
 }
