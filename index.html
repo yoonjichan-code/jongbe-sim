@@ -81,6 +81,14 @@
       background: var(--up-bg);
       color: var(--up);
     }
+    .badge-bear {
+      background: var(--down-bg);
+      color: var(--down);
+    }
+    .badge-bull {
+      background: var(--up-bg);
+      color: var(--up);
+    }
     .header-note {
       margin-top: 10px;
       padding: 8px 11px;
@@ -454,11 +462,14 @@
     <div class="topbar">
       <div class="top-row">
         <div class="brand">📈 종베 스캐너 · 모의투자 <span class="badge">KRX 종가 스냅샷</span></div>
-        <span class="badge mono" id="scanTime">불러오는 중</span>
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+          <span class="badge mono" id="regimeBadge">코스피 장세 확인 중</span>
+          <span class="badge mono" id="scanTime">불러오는 중</span>
+        </div>
       </div>
       <div class="header-note" id="headerNote">
         매일 장 마감(15:20) 최신 스캔·백테스트가 반영됩니다 · 모의투자는 내 브라우저에 저장됩니다
-        <span class="sub">모의투자·연구용이며 투자 권유가 아닙니다.</span>
+        <span class="sub">S2) 코스피 장세 스위칭 [하락우선]: 52주 고가 대비 -10% 이하(하락장)면 시가갭 ≤ +1.5% · 그 외(상승장·중립)는 시가갭 ≤ +6.0% · 겹치면 하락장 우선 · 모의투자·연구용이며 투자 권유가 아닙니다.</span>
       </div>
       <div class="equity-grid">
         <div>
@@ -498,7 +509,7 @@
       <div class="card">
         <div class="card-title">
           <span>조건검색식 설정</span>
-          <span class="badge">ETF·리츠·스팩·우선주 제외 · 이격도 &lt; +55% · 시가갭 ≤ +1.5%</span>
+          <span class="badge">ETF·리츠·스팩·우선주 제외 · 이격도 &lt; +55% · S2) 장세 스위칭 갭(하락장 ≤ +1.5% / 상승장 ≤ +6.0%)</span>
         </div>
         <div class="cond-grid">
           <div class="field">
@@ -523,7 +534,7 @@
           </div>
         </div>
         <p class="info-line">
-          공통 필터: 일봉 <strong>20거래일 이상</strong>(신규 상장주 제외) + <strong>당일 종가 &gt; 일봉 20일선</strong> + <strong>일봉 20일선 이격도 &lt; +55%</strong> + <strong>당일 시가갭 ≤ +1.5%</strong>(시가 ÷ 전일 종가 − 1)
+          공통 필터: 일봉 <strong>20거래일 이상</strong>(신규 상장주 제외) + <strong>당일 종가 &gt; 일봉 20일선</strong> + <strong>일봉 20일선 이격도 &lt; +55%</strong> + <strong>S2) 코스피 장세 스위칭 시가갭</strong>(하락장 ≤ +1.5% · 상승장·중립 ≤ +6.0%; 코스피 종가가 240거래일 최고가 대비 -10% 이하면 하락장, 겹치면 하락 우선) (시가 ÷ 전일 종가 − 1)
         </p>
         <button class="btn btn-primary" id="btnScan">🔍 이 조건으로 최신 스캔 결과 걸러보기</button>
       </div>
@@ -598,13 +609,13 @@
         <div class="strategy-chips">
           <span class="badge">시총 1,000억~5조</span>
           <span class="badge">일봉 20거래일↑ · 종가 &gt; 20일선</span>
-          <span class="badge">이격도 &lt; +55% · 시가갭 ≤ +1.5%</span>
+          <span class="badge">이격도 &lt; +55% · S2) 장세 스위칭 갭(하락장 ≤ +1.5% / 상승장 ≤ +6.0%)</span>
           <span class="badge">신고가 근접 -5% (당일 고가 기준)</span>
           <span class="badge">max(+10% 잠금가, 20선) 청산</span>
           <span class="badge">하루 추천주 1종목</span>
         </div>
         <p class="info-line">
-          공개 웹앱은 기본 전략의 백테스트 결과를 매일 장 마감 후 갱신된 <strong>data.json</strong>에서 불러옵니다.
+          공개 웹앱은 기본 전략의 백테스트 결과를 매일 장 마감 후 갱신된 <strong>data.json</strong>에서 불러옵니다. 백테스트는 각 신호일 날짜 당시의 코스피 장세로 시가갭 한도를 스위칭합니다(하락장 ≤ +1.5% · 상승장·중립 ≤ +6.0%).
         </p>
         <div class="refresh-row">
           <button class="btn btn-primary" id="btnBacktest" style="width:auto;">↻ 최신 데이터 다시 불러오기</button>
@@ -810,6 +821,22 @@
       pnlEl.textContent = `${pnl >= 0 ? "+" : ""}${fmt(pnl)}원 (${pct >= 0 ? "+" : ""}${pct.toFixed(2)}%)`;
       pnlEl.className = "stat-val mono " + (pnl > 0 ? "up" : pnl < 0 ? "down" : "");
       updateBudgetPreview();
+    }
+
+    function renderRegime(r) {
+      const el = document.getElementById("regimeBadge");
+      if (!el || !r) return;
+      const isBear = (r.regime || "BEAR") === "BEAR";
+      const hasDrop = r.kospi_drop_pct !== null && r.kospi_drop_pct !== undefined && !isNaN(Number(r.kospi_drop_pct));
+      const dropTxt = hasDrop ? ` · 52주 고가 ${Number(r.kospi_drop_pct).toFixed(1)}%` : "";
+      const limit = r.open_gap_limit_pct !== undefined && r.open_gap_limit_pct !== null
+        ? Number(r.open_gap_limit_pct).toFixed(1)
+        : (isBear ? "1.5" : "6.0");
+      const fb = r.regime_source === "fallback" ? " (조회 실패 보수 적용)" : "";
+      el.textContent = isBear
+        ? `📉 하락장${dropTxt}${fb} → 갭 ≤ +${limit}%`
+        : `📈 상승장${dropTxt} → 갭 ≤ +${limit}%`;
+      el.className = "badge mono " + (isBear ? "badge-bear" : "badge-bull");
     }
 
     // ---------- Scan results (from data.json snapshot) ----------
@@ -1055,7 +1082,7 @@
         row.innerHTML = `
           <div class="stock-left">
             <div class="stock-name">${esc(t.name)} <span class="badge mono">${esc(dateDot(t.date))}</span></div>
-            <div class="stock-sub mono">매수 ${fmt(t.entry)} → 매도 ${fmt(t.exit)} (${esc(t.reason)})${t.disparity_pct !== undefined ? ` · 이격도 ${t.disparity_pct >= 0 ? "+" : ""}${Number(t.disparity_pct).toFixed(2)}% · 갭 ${t.open_gap_pct >= 0 ? "+" : ""}${Number(t.open_gap_pct).toFixed(2)}%` : ""}</div>
+            <div class="stock-sub mono">매수 ${fmt(t.entry)} → 매도 ${fmt(t.exit)} (${esc(t.reason)})${t.disparity_pct !== undefined ? ` · 이격도 ${t.disparity_pct >= 0 ? "+" : ""}${Number(t.disparity_pct).toFixed(2)}% · 갭 ${t.open_gap_pct >= 0 ? "+" : ""}${Number(t.open_gap_pct).toFixed(2)}%` : ""}${t.regime ? ` · 장세 ${t.regime} ≤ +${Number(t.open_gap_limit_pct).toFixed(1)}%` : ""}</div>
           </div>
           <div class="price-box">
             <div class="price-main mono ${cls}">${t.ret_pct >= 0 ? "+" : ""}${Number(t.ret_pct).toFixed(2)}%</div>
@@ -1081,6 +1108,7 @@
         const scanDate = d.scan_date || ((d.scan && d.scan.recommended && d.scan.recommended.date) || "");
         document.getElementById("scanTime").textContent = scanDate ? `${dateDot(scanDate)} 종가 기준` : "최신 스냅샷";
         document.getElementById("footUpdated").textContent = "최종 갱신 " + (d.updated_at || "-");
+        renderRegime((d.backtest && d.backtest.regime ? d.backtest : d.scan) || null);
 
         renderPickBanner((d.scan && d.scan.recommended) || null);
         renderScanList();
